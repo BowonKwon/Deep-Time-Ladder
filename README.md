@@ -1,8 +1,8 @@
 # 시간의 사다리 — 빅뱅에서 오늘까지 · Deep Time Ladder: From the Big Bang to Today
 
-빅뱅부터 오늘까지를 여덟 장으로 나누고, 사건 72개의 연대를 한 점이 아니라 범위로 그린 사이트입니다. 지질 시대, 바다 동물 속의 수, 지구 평균 기온, 이산화탄소, 세계 인구를 같은 시간축에 놓았습니다. 연구에 따라 연대가 갈리는 사건은 평균 내지 않고 줄을 나누어 그렸습니다. 한국어와 영어로 읽을 수 있습니다. 판 0.1입니다.
+빅뱅부터 오늘까지를 여덟 장으로 나누고, 사건 72개의 연대에 범위가 있으면 한 점이 아니라 막대로 그린 사이트입니다. 지질 시대, 바다 동물 속의 수, 지구 평균 기온, 이산화탄소, 세계 인구를 같은 시간축에 놓았습니다. 연구에 따라 연대가 갈리는 사건은 평균 내지 않고 줄을 나누어 그렸습니다. 한국어와 영어로 읽을 수 있습니다. 판 0.1입니다.
 
-A site that divides the time from the Big Bang to today into eight chapters and draws the dates of 72 events as ranges rather than single points. Geological time, marine animal genera, global mean temperature, carbon dioxide and world population share the same time axes. Where studies disagree on a date, each view has its own row and none are averaged. It can be read in Korean and in English. This is version 0.1.
+A site that divides the time from the Big Bang to today into eight chapters and covers 72 events, drawing a date as a bar rather than a single point where it has a range. Geological time, marine animal genera, global mean temperature, carbon dioxide and world population share the same time axes. Where studies disagree on a date, each view has its own row and none are averaged. It can be read in Korean and in English. This is version 0.1.
 
 - 사이트 · Site: https://bowonkwon.github.io/Deep-Time-Ladder/
 
