@@ -14,7 +14,14 @@ header{background:var(--card);border-bottom:1px solid var(--line)}
 .bar a{text-decoration:none}.bar a:hover{text-decoration:underline}
 .brand{font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--fg);margin-right:auto}
 .bar nav{display:flex;flex-wrap:wrap;gap:2px 14px}.bar nav a[aria-current]{color:var(--fg);font-weight:600}
-.hub,button.theme{font:inherit;font-size:.86rem;color:var(--fg2);background:none;border:1px solid var(--line);border-radius:999px;padding:1px 11px;white-space:nowrap;cursor:pointer}
+.bar .tools{display:flex;align-items:center;gap:.6rem}
+.bar .hub{display:inline-flex;align-items:center;gap:.42rem;height:30px;padding:0 .8rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);font-size:.84rem;font-weight:600;white-space:nowrap}
+.bar .hub::before{content:"";width:.72em;height:.72em;flex:none;background:linear-gradient(var(--s1),var(--s1)) 0 0/42% 42% no-repeat,linear-gradient(var(--s1),var(--s1)) 100% 0/42% 42% no-repeat,linear-gradient(var(--s1),var(--s1)) 0 100%/42% 42% no-repeat,linear-gradient(var(--s1),var(--s1)) 100% 100%/42% 42% no-repeat}
+.bar .hub:hover{text-decoration:none;border-color:var(--s1);color:var(--s1)}
+.bar .lang{display:inline-flex;align-items:center;height:30px;padding:0 .7rem;border:1px solid var(--line);border-radius:999px;color:var(--fg2);font-size:.88rem;white-space:nowrap}
+.bar .lang:hover{text-decoration:none;color:var(--fg);border-color:var(--fg2)}
+button.theme{font:inherit;width:30px;height:30px;padding:0;font-size:.9rem;line-height:1;color:var(--fg2);background:transparent;border:1px solid var(--line);border-radius:999px;cursor:pointer}
+button.theme:hover{color:var(--fg);border-color:var(--fg2)}
 .chips ol{max-width:1040px;margin:0 auto;padding:2px 16px 8px;display:flex;flex-wrap:wrap;gap:4px 6px;list-style:none;font-size:.88rem}
 .chips a{display:block;text-decoration:none;color:var(--fg2);border:1px solid var(--line);border-radius:5px;padding:0 9px}
 .chips a:hover{border-color:var(--s1)}.chips a[aria-current]{color:var(--fg);border-color:var(--fg);font-weight:600}

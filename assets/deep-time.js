@@ -333,10 +333,17 @@
 
   // ── theme and layout ────────────────────────
   const root = document.documentElement, btn = document.querySelector("button.theme");
-  if (btn) btn.addEventListener("click", () => {
-    const cur = root.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"), nx = cur === "dark" ? "light" : "dark";
-    root.dataset.theme = nx; try { localStorage.setItem("dtl-theme", nx); } catch (e) { /* private mode */ }
-  });
+  if (btn) {   // three states: follow the device (◑), light (☀), dark (☾)
+    let cur = root.dataset.theme === "light" || root.dataset.theme === "dark" ? root.dataset.theme : "";
+    const show = () => { btn.textContent = cur === "dark" ? "\u263e" : cur === "light" ? "\u2600" : "\u25d1"; };
+    show();
+    btn.addEventListener("click", () => {
+      cur = cur === "" ? "light" : cur === "light" ? "dark" : "";
+      if (cur) root.dataset.theme = cur; else delete root.dataset.theme;
+      try { if (cur) localStorage.setItem("dtl-theme", cur); else localStorage.removeItem("dtl-theme"); } catch (e) { /* private mode */ }
+      show();
+    });
+  }
   const figs = [...document.querySelectorAll(".fig")];
   let lastW = 0, tmr;
   const run = () => { const w = document.querySelector("main").clientWidth; if (w !== lastW) { lastW = w; figs.forEach(draw); } };
